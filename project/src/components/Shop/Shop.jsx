@@ -1,6 +1,6 @@
 import React from 'react'
 import './Shop.css'
-import Product from '../../common/Product/Product';
+import Product from '../../common/product/Product';
 
 function Shop() {
   return (
